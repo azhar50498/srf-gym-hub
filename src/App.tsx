@@ -1,6 +1,7 @@
 import React, { useState, useRef, useMemo } from 'react';
 import { motion, AnimatePresence, useScroll, useTransform } from 'motion/react';
 import { MapPin, MessageCircle, X, Dumbbell, Activity, Users, Flame, Utensils, HeartPulse, Trophy, Copyright, Instagram, Facebook, Clock, Youtube } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 const Logo = React.memo(() => {
   const [isHovered, setIsHovered] = useState(false);
@@ -546,6 +547,8 @@ export default function App() {
       {/* AI CONCIERGE */}
       <AIConcierge />
       
+      {/* Vercel Analytics */}
+      <Analytics />
     </div>
   );
 }
